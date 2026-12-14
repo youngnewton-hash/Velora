@@ -1,3 +1,6 @@
+// import type { Link } from "react-router-dom"
+import { Link } from "react-router-dom"
+
 function Hero() {
   return (
     <div className="relative overflow-hidden lg:h-[100svh]">
@@ -16,13 +19,15 @@ function Hero() {
         <h1 className="text-5xl font-bold text-green-900 sm:text-6xl">Live Bolder.</h1>
         <p className="mt-4 text-lg text-black">Discover premium fashion pieces designed for the modern man.</p>
         
+        
+        
         <div className="flex justify-start items-center pt-4 gap-4">
-          <button className="bg-black text-white py-2 px-4 rounded-lg hover:bg-gray-800">
+          <Link to="/shop" className="bg-black text-white py-2 px-4 rounded-lg hover:bg-gray-800">
             Shop Now
-          </button>
-          <button className="border border-black text-black py-2 px-4 rounded-lg hover:bg-gray-200">
+          </Link>
+          < Link to="/shop#categories" className="border border-black text-black py-2 px-4 rounded-lg hover:bg-gray-200">
             View Collection
-          </button>
+          </Link>
         </div>
       </div>
     </div>
